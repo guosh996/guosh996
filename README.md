@@ -1,0 +1,11 @@
+# Hi, I'm guosh996 👋
+
+I'm an LLM engineer and a graduate of Beijing Jiaotong University (北京交通大学).
+
+I work on LLM post-training and GPU inference. I'm especially interested in how small numerical differences affect training and how to keep generation reproducible when batching requests.
+
+### Technical interests
+
+- **Post-training** — supervised fine-tuning, reward modeling, and reinforcement learning with GRPO
+- **Training systems** — distributed training, mixed precision, and numerical stability
+- **Inference** — attention kernels, quantization, and KV cache reuse
