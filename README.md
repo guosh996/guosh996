@@ -6,6 +6,6 @@ I work on post-training and GPU inference. I'm especially interested in how smal
 
 ## Technical interests
 
-- **Post-training** — supervised fine-tuning, reward modeling, and reinforcement learning with GRPO
+- **Post-training** — supervised fine-tuning, reward modeling, and reinforcement learning with Group Relative Policy Optimization (GRPO)
 - **Training systems** — distributed training, mixed precision, and numerical stability
-- **Inference** — attention kernels, quantization, and KV cache reuse
+- **Inference** — attention kernels, quantization, and key-value (KV) cache reuse
