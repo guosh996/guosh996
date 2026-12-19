@@ -4,7 +4,7 @@ I'm an algorithm engineer specializing in large language models. I graduated fro
 
 I work on post-training and GPU inference. I'm especially interested in how small numerical differences affect training and how to keep generation reproducible when batching requests.
 
-### Technical interests
+## Technical interests
 
 - **Post-training** — supervised fine-tuning, reward modeling, and reinforcement learning with GRPO
 - **Training systems** — distributed training, mixed precision, and numerical stability
